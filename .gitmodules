@@ -1,0 +1,9 @@
+[submodule "sdk-ecommerce-example"]
+	path = sdk-ecommerce-example
+	url = https://github.com/luccastk/sdk-ecommerce-example.git
+[submodule "sdk-antifraud-api"]
+	path = sdk-antifraud-api
+	url = https://github.com/luccastk/sdk-antifraud-api.git
+[submodule "sdk-antifraud"]
+	path = sdk-antifraud
+	url = https://github.com/luccastk/sdk-antifraud.git
